@@ -1,22 +1,45 @@
 <!doctype html>
 <html lang="ru">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5e9e8">
-  <meta name="description" content="Ирина Алешина, мастер бровей. Ламинирование ресниц, окрашивание и коррекция бровей, перманентный макияж. Примеры работ и цены на процедуры.">
+  <meta name="description"
+    content="Ирина Алешина, мастер бровей. Ламинирование ресниц, окрашивание и коррекция бровей, перманентный макияж. Примеры работ и цены на процедуры.">
   <title>Ирина Алешина — мастер бровей</title>
   <script type="module" src="./src/main.js"></script>
 </head>
+
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2 2 4-4"/></symbol>
-    <symbol id="i-gallery" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><circle cx="8" cy="9" r="1.2"/><path d="m3 18 5-5 3 3 4-6 6 7"/></symbol>
-    <symbol id="i-education" viewBox="0 0 28 28"><path d="m1 10 13-6 13 6-13 6-13-6Zm4 3v7l9 4 8-4v-7m4-3v10"/></symbol>
-    <symbol id="i-award" viewBox="0 0 28 28"><path d="m14 2 3 1.5 3 .5 1.3 2.8 2 2.5-.3 3 .3 3-2 2.4-1.3 2.6-3 .6-3 1.5-3-1.5-3-.6-1.3-2.6-2-2.5.3-3-.3-3 2-2.4L8 4l3-.5L14 2Zm-6 18-2 6 4-1.5 1.5 2 1.5-5m4-1 1.5 5.5 1.5-2 3 1-2-7"/><circle cx="14" cy="12" r="4.5"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 28 28"><path d="M14 2c3 2 7 3.5 11 4v7c0 6-5 10.5-11 14C8 23.5 3 19 3 13V6c4-.5 8-2 11-4Z"/><path d="m9.5 14 3 3 6-7"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 28 28"><path d="m2 10 12-6 12 6-12 6-12-6Zm1 5 11 6 11-6m-22 5 11 6 11-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="3" />
+      <path d="M7 3v4m10-4v4M3 10h18m-13 5 2 2 4-4" />
+    </symbol>
+    <symbol id="i-gallery" viewBox="0 0 24 24">
+      <rect x="2.5" y="4" width="19" height="16" rx="2" />
+      <circle cx="8" cy="9" r="1.2" />
+      <path d="m3 18 5-5 3 3 4-6 6 7" />
+    </symbol>
+    <symbol id="i-education" viewBox="0 0 28 28">
+      <path d="m1 10 13-6 13 6-13 6-13-6Zm4 3v7l9 4 8-4v-7m4-3v10" />
+    </symbol>
+    <symbol id="i-award" viewBox="0 0 28 28">
+      <path
+        d="m14 2 3 1.5 3 .5 1.3 2.8 2 2.5-.3 3 .3 3-2 2.4-1.3 2.6-3 .6-3 1.5-3-1.5-3-.6-1.3-2.6-2-2.5.3-3-.3-3 2-2.4L8 4l3-.5L14 2Zm-6 18-2 6 4-1.5 1.5 2 1.5-5m4-1 1.5 5.5 1.5-2 3 1-2-7" />
+      <circle cx="14" cy="12" r="4.5" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 28 28">
+      <path d="M14 2c3 2 7 3.5 11 4v7c0 6-5 10.5-11 14C8 23.5 3 19 3 13V6c4-.5 8-2 11-4Z" />
+      <path d="m9.5 14 3 3 6-7" />
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 28 28">
+      <path d="m2 10 12-6 12 6-12 6-12-6Zm1 5 11 6 11-6m-22 5 11 6 11-6" />
+    </symbol>
   </svg>
   <a class="skip" href="#main">К содержанию</a>
   <header>
@@ -26,67 +49,167 @@
         <a href="#services">Услуги</a><a href="#works">Работы</a><a href="#about">Обо мне</a>
         <button type="button" data-info="reviews">Отзывы</button><button type="button" data-info="faq">Вопросы</button>
       </nav>
-      <button class="button solid header-book" data-book><svg><use href="#i-calendar"/></svg>Записаться</button>
-      <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+      <button class="button solid header-book" data-book><svg>
+          <use href="#i-calendar" />
+        </svg>Записаться</button>
+      <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false"
+        aria-label="Открыть меню"><span></span><span></span></button>
     </div>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <img class="hero-photo" src="./images/irina-hero.jpg" width="1122" height="1402" alt="Портрет Ирины Алешиной" fetchpriority="high">
+        <img class="hero-photo" src="./images/irina-hero.jpg" width="1122" height="1402" alt="Портрет Ирины Алешиной"
+          fetchpriority="high">
         <p class="eyebrow">Ламинирование ресниц <b>·</b> Окрашивание и коррекция <b>·</b> Перманентный макияж</p>
         <h1 id="hero-title">Естественные и&nbsp;выразительные брови</h1>
-        <p class="hero-copy">Индивидуальный подход, безопасные техники и&nbsp;стойкий результат, который подчёркивает вашу естественную красоту.</p>
-        <div class="hero-actions"><button class="button solid" data-book>Записаться на процедуру <svg><use href="#i-arrow"/></svg></button><a class="button outline" href="#works"><svg><use href="#i-gallery"/></svg>Посмотреть работы</a></div>
+        <p class="hero-copy">Индивидуальный подход, безопасные техники и&nbsp;стойкий результат, который подчёркивает
+          вашу естественную красоту.</p>
+        <div class="hero-actions"><button class="button solid" data-book>Записаться на процедуру <svg>
+              <use href="#i-arrow" />
+            </svg></button><a class="button outline" href="#works"><svg>
+              <use href="#i-gallery" />
+            </svg>Посмотреть работы</a></div>
         <ul class="credentials">
-          <li><svg><use href="#i-education"/></svg>Медицинское<br>образование</li>
-          <li><svg><use href="#i-award"/></svg>4 года<br>практики</li>
-          <li><svg><use href="#i-shield"/></svg>Сертифицированный<br>мастер</li>
+          <li><svg>
+              <use href="#i-education" />
+            </svg>Медицинское<br>образование</li>
+          <li><svg>
+              <use href="#i-award" />
+            </svg>4 года<br>практики</li>
+          <li><svg>
+              <use href="#i-shield" />
+            </svg>Сертифицированный<br>мастер</li>
         </ul>
       </div>
     </section>
     <section class="wrap services" id="services" aria-labelledby="services-title">
-      <div class="section-heading"><h2 id="services-title">Услуги и цены</h2><span class="rule"></span><button class="text-link" data-info="services">Все услуги <svg><use href="#i-arrow"/></svg></button></div>
+      <div class="section-heading">
+        <h2 id="services-title">Услуги и цены</h2><span class="rule"></span><button class="text-link"
+          data-info="services">Все услуги <svg>
+            <use href="#i-arrow" />
+          </svg></button>
+      </div>
       <div class="service-grid">
-        <article class="service-card"><img src="./work/ламинирование ресниц/brow-02.webp" alt="Ресницы после ламинирования"><div><h3>Ламинирование ресниц</h3><p>Придаём натуральным ресницам заметный изгиб.</p><footer><span>1 300 ₽</span><button class="round" data-service="lamination" aria-label="Подробнее о ламинировании ресниц"><svg><use href="#i-arrow"/></svg></button></footer></div></article>
-        <article class="service-card"><img src="./work/окрашивание и коррекция/brow-01.webp" alt="Брови после окрашивания и коррекции"><div><h3>Окрашивание и коррекция</h3><p>Оформляем брови и подбираем оттенок под цвет волос.</p><footer><span>от 300 ₽</span><button class="round" data-service="tint" aria-label="Подробнее об окрашивании и коррекции бровей"><svg><use href="#i-arrow"/></svg></button></footer></div></article>
-        <article class="service-card"><img src="./work/перманентный макияж/brow-08.webp" alt="Пример перманентного макияжа"><div><h3>Перманентный макияж</h3><p>Подчёркиваем форму бровей, линию век или оттенок губ.</p><footer><span>от 1 300 ₽</span><button class="round" data-service="permanent" aria-label="Подробнее о перманентном макияже"><svg><use href="#i-arrow"/></svg></button></footer></div></article>
+        <article class="service-card"><img src="./work/ламинирование ресниц/brow-02.webp"
+            alt="Ресницы после ламинирования">
+          <div>
+            <h3>Ламинирование ресниц</h3>
+            <p>Придаём натуральным ресницам заметный изгиб.</p>
+            <footer><span>1 300 ₽</span><button class="round" data-service="lamination"
+                aria-label="Подробнее о ламинировании ресниц"><svg>
+                  <use href="#i-arrow" />
+                </svg></button></footer>
+          </div>
+        </article>
+        <article class="service-card"><img src="./work/окрашивание и коррекция/brow-01.webp"
+            alt="Брови после окрашивания и коррекции">
+          <div>
+            <h3>Окрашивание и коррекция</h3>
+            <p>Оформляем брови и подбираем оттенок под цвет волос.</p>
+            <footer><span>от 300 ₽</span><button class="round" data-service="tint"
+                aria-label="Подробнее об окрашивании и коррекции бровей"><svg>
+                  <use href="#i-arrow" />
+                </svg></button></footer>
+          </div>
+        </article>
+        <article class="service-card"><img src="./work/перманентный макияж/brow-08.webp"
+            alt="Пример перманентного макияжа">
+          <div>
+            <h3>Перманентный макияж</h3>
+            <p>Подчёркиваем форму бровей, линию век или оттенок губ.</p>
+            <footer><span>от 1 300 ₽</span><button class="round" data-service="permanent"
+                aria-label="Подробнее о перманентном макияже"><svg>
+                  <use href="#i-arrow" />
+                </svg></button></footer>
+          </div>
+        </article>
       </div>
     </section>
     <section class="wrap works" id="works" aria-labelledby="works-title">
-      <div class="works-head"><h2 id="works-title">Мои работы</h2>
-        <div class="filters" role="group" aria-label="Фильтр работ"><button data-filter="all" aria-pressed="true">Все работы</button><button data-filter="lamination" aria-pressed="false">Ламинирование ресниц</button><button data-filter="tint" aria-pressed="false">Окрашивание и коррекция</button><button data-filter="permanent" aria-pressed="false">Перманентный макияж</button></div>
-        <div class="gallery-arrows"><button class="round prev" data-shift="-1" aria-label="Предыдущие работы"><svg><use href="#i-arrow"/></svg></button><button class="round" data-shift="1" aria-label="Следующие работы"><svg><use href="#i-arrow"/></svg></button></div>
+      <div class="works-head">
+        <h2 id="works-title">Мои работы</h2>
+        <div class="filters" role="group" aria-label="Фильтр работ"><button data-filter="all" aria-pressed="true">Все
+            работы</button><button data-filter="lamination" aria-pressed="false">Ламинирование ресниц</button><button
+            data-filter="tint" aria-pressed="false">Окрашивание и коррекция</button><button data-filter="permanent"
+            aria-pressed="false">Перманентный макияж</button></div>
+        <div class="gallery-arrows"><button class="round prev" data-shift="-1" aria-label="Предыдущие работы"><svg>
+              <use href="#i-arrow" />
+            </svg></button><button class="round" data-shift="1" aria-label="Следующие работы"><svg>
+              <use href="#i-arrow" />
+            </svg></button></div>
       </div>
-      <div class="gallery" id="gallery"></div><div class="dots" id="gallery-pages" role="group" aria-label="Страницы галереи"></div>
+      <div class="gallery" id="gallery"></div>
+      <div class="dots" id="gallery-pages" role="group" aria-label="Страницы галереи"></div>
     </section>
     <section class="wide about" id="about" aria-labelledby="about-title">
       <img class="studio-photo" loading="lazy" src="./images/irina-about.webp" alt="Ирина Алешина в маске и перчатках">
-      <div class="about-copy"><h2 id="about-title">Обо мне</h2>
-        <p>Меня зовут Ирина Алешина. Я сертифицированный мастер с медицинским образованием. Четыре года работаю в бьюти-сфере. Оформляю брови, ламинирую ресницы, делаю перманентный макияж, восковую депиляцию и ультразвуковую чистку лица.</p>
-        <ul class="credentials"><li><svg><use href="#i-education"/></svg>Медицинское<br>образование</li><li><svg><use href="#i-award"/></svg>4 года<br>практики</li><li><svg><use href="#i-layers"/></svg>Повышение<br>квалификации</li></ul>
-        <button class="button outline compact" data-info="certificates">Мои сертификаты <svg><use href="#i-arrow"/></svg></button>
+      <div class="about-copy">
+        <h2 id="about-title">Обо мне</h2>
+        <p>Меня зовут Ирина Алешина. Я сертифицированный мастер с медицинским образованием. Четыре года работаю в
+          бьюти-сфере. Оформляю брови, ламинирую ресницы, делаю перманентный макияж, восковую депиляцию и ультразвуковую
+          чистку лица.</p>
+        <ul class="credentials">
+          <li><svg>
+              <use href="#i-education" />
+            </svg>Медицинское<br>образование</li>
+          <li><svg>
+              <use href="#i-award" />
+            </svg>4 года<br>практики</li>
+          <li><svg>
+              <use href="#i-layers" />
+            </svg>Повышение<br>квалификации</li>
+        </ul>
+        <button class="button outline compact" data-info="certificates">Мои сертификаты <svg>
+            <use href="#i-arrow" />
+          </svg></button>
       </div>
     </section>
-    <section class="wide booking-banner" id="booking"><div><h2>Запись на процедуру</h2><p>Напишите мне или позвоните —<br>подберём процедуру и удобное время.</p></div>
-      <div class="banner-action"><ol class="steps"><li>Свяжитесь со мной</li><li>Выберите услугу</li><li>Согласуем время</li></ol><button class="button light compact" data-book>Записаться онлайн <svg><use href="#i-arrow"/></svg></button></div>
+    <section class="wide booking-banner" id="booking">
+      <div>
+        <h2>Запись на процедуру</h2>
+        <p>Напишите мне или позвоните —<br>подберём процедуру и удобное время.</p>
+      </div>
+      <div class="banner-action">
+        <ol class="steps">
+          <li>Свяжитесь со мной</li>
+          <li>Выберите услугу</li>
+          <li>Согласуем время</li>
+        </ol><button class="button light compact" data-book>Записаться онлайн <svg>
+            <use href="#i-arrow" />
+          </svg></button>
+      </div>
     </section>
   </main>
-  <footer class="page-footer"><div class="wrap"><a href="#top" class="brand"><span>Ирина Алешина</span><small>Мастер бровей</small></a><nav aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#works">Работы</a><a href="#about">Обо мне</a><button data-info="reviews">Отзывы</button><button data-info="faq">Вопросы</button></nav><div class="footer-contacts"><span>г. Орёл</span><a href="mailto:irishaorel@mail.ru">irishaorel@mail.ru</a></div></div></footer>
+  <footer class="page-footer">
+    <div class="wrap"><a href="#top" class="brand"><span>Ирина Алешина</span><small>Мастер бровей</small></a>
+      <nav aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#works">Работы</a><a
+          href="#about">Обо мне</a><button data-info="reviews">Отзывы</button><button data-info="faq">Вопросы</button>
+      </nav>
+      <div class="footer-contacts"><span>г. Орёл</span><a href="mailto:irishaorel@mail.ru">irishaorel@mail.ru</a></div>
+    </div>
+  </footer>
   <template id="contact-menu">
     <p>Приём в Орле. Напишите мне или позвоните, чтобы подобрать удобное время.</p>
     <div class="contact-grid">
-      <section class="telegram"><h3>Telegram</h3>
+      <section class="telegram">
+        <h3>Telegram</h3>
         <div class="qr" data-qr><span>Место для<br>QR-кода</span></div>
         <span data-telegram-name>@ваш_username</span>
       </section>
       <div class="contact-links">
-        <a href="https://vk.com/brovirinaorel" target="_blank" rel="noopener noreferrer"><strong>ВКонтакте</strong><span>@brovirinaorel</span></a>
+        <a href="https://vk.com/brovirinaorel" target="_blank"
+          rel="noopener noreferrer"><strong>ВКонтакте</strong><span>@brovirinaorel</span></a>
         <a href="tel:+79538130848"><strong>Позвонить</strong><span>+7 (953) 813-08-48</span></a>
-        <a href="https://www.instagram.com/browirina_orel/" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong><span>@browirina_orel</span></a>
+        <a href="https://www.instagram.com/browirina_orel/" target="_blank"
+          rel="noopener noreferrer"><strong>Instagram</strong><span>@browirina_orel</span></a>
       </div>
     </div>
   </template>
-  <dialog id="modal" aria-labelledby="dialog-title"><button class="close round" type="button" aria-label="Закрыть">×</button><div id="dialog-content"></div></dialog>
+  <dialog id="modal" aria-labelledby="dialog-title"><button class="close round" type="button"
+      aria-label="Закрыть">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
 </body>
+
 </html>

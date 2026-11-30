@@ -1,6 +1,54 @@
 import { services, works } from "../data/site.js";
 import { showDialog } from "./dialog.js";
 
+function onSwipe(element, shift) {
+  let start;
+  element.addEventListener("touchstart", event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  element.addEventListener("touchcancel", () => { start = null; });
+  element.addEventListener("touchend", event => {
+    if (!start) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+    // A completed swipe on a thumbnail must not also activate its button.
+    event.preventDefault();
+    shift(dx < 0 ? 1 : -1);
+  }, { passive: false });
+}
+
+function describeWork({ category, file }) {
+  const service = services[category];
+  const title = "Работа №" + (service.photos.indexOf(file) + 1);
+  return { title, caption: service.name, alt: `${title} — ${service.name.toLowerCase()}` };
+}
+
+function openPhoto(items, index) {
+  const { title } = describeWork(items[index]);
+  const content = showDialog(title);
+  const heading = content.querySelector("h2");
+  const photo = new Image();
+  const caption = document.createElement("p");
+  photo.className = "work-photo";
+  content.append(photo, caption);
+  function display() {
+    const work = items[index];
+    const description = describeWork(work);
+    photo.src = work.src;
+    photo.alt = description.alt;
+    heading.textContent = description.title;
+    caption.textContent = description.caption;
+  }
+  display();
+  onSwipe(photo, direction => {
+    index = (index + direction + items.length) % items.length;
+    display();
+  });
+}
+
 export function initGallery() {
   const gallery = document.querySelector("#gallery");
   const pages = document.querySelector("#gallery-pages");
@@ -18,24 +66,16 @@ export function initGallery() {
     // Keep the last page full when the collection is larger than one row.
     const start = Math.min(page * count, Math.max(0, items.length - count));
     gallery.replaceChildren();
-    for (const { src, category, file } of items.slice(start, start + count)) {
-      const serviceName = services[category].name;
-      const title = "Работа №" + (services[category].photos.indexOf(file) + 1);
+    for (let index = start; index < Math.min(start + count, items.length); index++) {
+      const work = items[index];
       const button = document.createElement("button");
       const image = new Image();
-      image.src = src;
-      image.alt = `${title} — ${serviceName.toLowerCase()}`;
+      image.src = work.src;
+      image.alt = describeWork(work).alt;
       image.loading = "lazy";
       button.append(image);
       button.setAttribute("aria-label", "Увеличить фото. " + image.alt);
-      button.addEventListener("click", () => {
-        const photo = new Image();
-        photo.src = image.src;
-        photo.alt = image.alt;
-        const caption = document.createElement("p");
-        caption.textContent = serviceName;
-        showDialog(title).append(photo, caption);
-      });
+      button.addEventListener("click", () => openPhoto(items, index));
       gallery.append(button);
     }
     arrows.forEach(button => {
@@ -65,9 +105,12 @@ export function initGallery() {
     filters.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
     renderGallery();
   }));
-  arrows.forEach(button => button.addEventListener("click", () => {
-    page += Number(button.dataset.shift);
+  function shiftPage(direction) {
+    if (arrows[0].disabled) return;
+    page += direction;
     renderGallery();
-  }));
+  }
+  arrows.forEach(button => button.addEventListener("click", () => shiftPage(Number(button.dataset.shift))));
+  onSwipe(gallery, shiftPage);
   renderGallery();
 }
