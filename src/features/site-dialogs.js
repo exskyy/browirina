@@ -57,9 +57,14 @@ function showReviews() {
     card.className = "review";
     const quote = document.createElement("blockquote");
     quote.textContent = review.text;
-    const author = document.createElement("figcaption");
-    author.textContent = review.author;
-    card.append(quote, author);
+    const caption = document.createElement("figcaption");
+    caption.textContent = review.author || "без имени";
+    if (review.procedure) {
+      const separator = document.createElement("span");
+      separator.textContent = "·";
+      caption.append(" ", separator, " " + review.procedure);
+    }
+    card.append(quote, caption);
     content.append(card);
   }
 }

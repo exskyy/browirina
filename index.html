@@ -8,6 +8,7 @@
   <meta name="description"
     content="Ирина Алешина, мастер бровей. Ламинирование ресниц, окрашивание и коррекция бровей, перманентный макияж. Примеры работ и цены на процедуры.">
   <title>Ирина Алешина — мастер бровей</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
   <script type="module" src="./src/main.js"></script>
 </head>
 
@@ -59,8 +60,10 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
-        <img class="hero-photo" src="./images/irina-hero.jpg" width="1122" height="1402" alt="Портрет Ирины Алешиной"
-          fetchpriority="high">
+        <img class="hero-photo" src="./images/irina-hero-800.webp"
+          srcset="./images/irina-hero-480.webp 480w, ./images/irina-hero-800.webp 800w, ./images/irina-hero-1122.webp 1122w"
+          sizes="(max-width: 700px) 400px, (max-width: 880px) 340px, (max-width: 1413px) 44vw, 621px"
+          width="1122" height="1402" alt="Портрет Ирины Алешиной" fetchpriority="high">
         <p class="eyebrow">Ламинирование ресниц <b>·</b> Окрашивание и коррекция <b>·</b> Перманентный макияж</p>
         <h1 id="hero-title">Естественные и&nbsp;выразительные брови</h1>
         <p class="hero-copy">Индивидуальный подход, безопасные техники и&nbsp;стойкий результат, который подчёркивает
@@ -91,8 +94,8 @@
           </svg></button>
       </div>
       <div class="service-grid">
-        <article class="service-card"><img src="./work/ламинирование ресниц/brow-02.webp"
-            alt="Ресницы после ламинирования">
+        <article class="service-card"><img src="./src/work-thumbnails/brow-02.webp" width="720" height="480"
+            loading="lazy" decoding="async" alt="Ресницы после ламинирования">
           <div>
             <h3>Ламинирование ресниц</h3>
             <p>Придаём натуральным ресницам заметный изгиб.</p>
@@ -102,8 +105,8 @@
                 </svg></button></footer>
           </div>
         </article>
-        <article class="service-card"><img src="./work/окрашивание и коррекция/brow-01.webp"
-            alt="Брови после окрашивания и коррекции">
+        <article class="service-card"><img src="./src/work-thumbnails/brow-01.webp" width="720" height="480"
+            loading="lazy" decoding="async" alt="Брови после окрашивания и коррекции">
           <div>
             <h3>Окрашивание и коррекция</h3>
             <p>Оформляем брови и подбираем оттенок под цвет волос.</p>
@@ -113,8 +116,8 @@
                 </svg></button></footer>
           </div>
         </article>
-        <article class="service-card"><img src="./work/перманентный макияж/brow-08.webp"
-            alt="Пример перманентного макияжа">
+        <article class="service-card"><img src="./src/work-thumbnails/brow-08.webp" width="720" height="481"
+            loading="lazy" decoding="async" alt="Пример перманентного макияжа">
           <div>
             <h3>Перманентный макияж</h3>
             <p>Подчёркиваем форму бровей, линию век или оттенок губ.</p>
@@ -143,7 +146,8 @@
       <div class="dots" id="gallery-pages" role="group" aria-label="Страницы галереи"></div>
     </section>
     <section class="wide about" id="about" aria-labelledby="about-title">
-      <img class="studio-photo" loading="lazy" src="./images/irina-about.webp" alt="Ирина Алешина в маске и перчатках">
+      <img class="studio-photo" src="./images/irina-about.webp" width="1073" height="1466"
+        loading="lazy" decoding="async" alt="Ирина Алешина в маске и перчатках">
       <div class="about-copy">
         <h2 id="about-title">Обо мне</h2>
         <p>Меня зовут Ирина Алешина. Я сертифицированный мастер с медицинским образованием. Четыре года работаю в

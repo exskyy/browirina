@@ -1,0 +1,69 @@
+<div id="irina-review-preview" class="viz-dotted-background" lang="ru">
+  <section class="review-window" aria-labelledby="irina-review-title">
+    <header>
+      <h2 id="irina-review-title">Отзывы</h2>
+    </header>
+    <figure>
+      <blockquote>Здесь будет текст короткого отзыва клиента.</blockquote>
+      <figcaption>Имя клиента <span>·</span> Название процедуры</figcaption>
+    </figure>
+    <figure>
+      <blockquote>Здесь будет текст более подробного отзыва. В карточке достаточно места, чтобы сохранить весь текст и разбить его на абзацы.</blockquote>
+      <figcaption>Имя клиента <span>·</span> Название процедуры</figcaption>
+    </figure>
+  </section>
+</div>
+<style>
+  #irina-review-preview {
+    display: grid;
+    place-items: center;
+    padding: clamp(12px, 5vw, 36px);
+  }
+  #irina-review-preview .review-window {
+    box-sizing: border-box;
+    width: min(100%, 560px);
+    padding: clamp(16px, 5vw, 36px);
+    border: 1px solid #ddc5c4;
+    border-radius: 6px;
+    background: #f6ebea;
+    color: #351f20;
+    box-shadow: 0 12px 30px #351f201a;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #irina-review-preview header {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  #irina-review-preview h2 {
+    margin: 0;
+    font: 400 clamp(30px, 6vw, 44px)/1.1 Georgia, "Times New Roman", serif;
+  }
+  #irina-review-preview figure {
+    position: relative;
+    margin: 0;
+    padding: 18px 16px 16px 40px;
+    border: 1px solid #ddc5c4;
+    border-radius: 4px;
+    background: #fff8f6;
+  }
+  #irina-review-preview figure + figure { margin-top: 12px; }
+  #irina-review-preview figure::before {
+    position: absolute;
+    top: 9px;
+    left: 12px;
+    color: #69464a;
+    content: "“" / "";
+    font-size: 41px;
+    line-height: 1;
+  }
+  #irina-review-preview blockquote {
+    margin: 0;
+    font: 400 17px/1.5 Georgia, "Times New Roman", serif;
+  }
+  #irina-review-preview figcaption {
+    margin-top: 12px;
+    color: #69464a;
+    font: 400 13px/1.45 system-ui, sans-serif;
+  }
+  #irina-review-preview figcaption span { padding-inline: 3px; }
+</style>

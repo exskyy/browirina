@@ -1,6 +1,12 @@
 import { services, works } from "../data/site.js";
 import { showDialog } from "./dialog.js";
 
+const thumbnails = import.meta.glob("../work-thumbnails/*.webp", {
+  eager: true,
+  import: "default",
+  query: "?url"
+});
+
 function onSwipe(element, shift) {
   let start;
   element.addEventListener("touchstart", event => {
@@ -70,9 +76,10 @@ export function initGallery() {
       const work = items[index];
       const button = document.createElement("button");
       const image = new Image();
-      image.src = work.src;
-      image.alt = describeWork(work).alt;
       image.loading = "lazy";
+      image.decoding = "async";
+      image.src = thumbnails[`../work-thumbnails/${work.file}`] ?? work.src;
+      image.alt = describeWork(work).alt;
       button.append(image);
       button.setAttribute("aria-label", "Увеличить фото. " + image.alt);
       button.addEventListener("click", () => openPhoto(items, index));
